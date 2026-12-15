@@ -464,7 +464,7 @@ for row_idx, var in enumerate(vars_plot):
                 ax.set_ylabel(f'Profundidade (m)\n\n Temperatura ({unid[var]})', fontsize=11, fontweight='bold')
                     
             if col_idx == 0 and var == 'salt':
-                ax.set_ylabel(f'Profundidade (m)\n\n Salinidade ({unid[var]})', fontsize=11, fontweight='bold')
+                ax.set_ylabel(f'Profundidade (m)\n\n Salinidade', fontsize=11, fontweight='bold')
                 
             if col_idx == 0 and var == 'pv':
                 ax.set_ylabel(f'Profundidade (m)\n\n PV ({unid[var]})', fontsize=11, fontweight='bold')
