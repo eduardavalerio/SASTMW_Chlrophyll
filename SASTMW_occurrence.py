@@ -54,7 +54,7 @@ norm = mcolors.BoundaryNorm(limites, cmap_combinado.N)
 ds = glob('/Users/eduardavalerio/los/codes/data_tonetcdf-produtos/AMSTAS_*.nc')
 ds.sort()
 
-#----------------------------------------------------------------------------
+#-----------------------------------------------------------------------------
 # 1. AMSTAS occurrence month by month for all years, considering only the surface
 
 # loop to open each dataset - combine the pcolormesh plots into a single figure
