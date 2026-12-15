@@ -91,12 +91,12 @@ for ano in anos:
             mask = ((t_mes >= 12.3) & (t_mes <= 14.0)) & ((s_mes >= 35.0) & (s_mes <= 35.4)) & p_mes
             a3[:, :, :, m] = mask.astype(np.int8)
 
-        del temp, salt, pv_mask, t_mes, s_mes, p_mes, mask
+        del temp, salt, pv_mask, t_mes, s_mes, p_mes, mask #delete to free up RAM space 
         gc.collect()
 
-    print(f"salvo {ano}!")
+    print(f"salvo {ano}!") #save mask for each year 2002 to 2020
 
-#testando abrir os arquivos
+#testing to open the netcdf files 
 ds = glob('/Users/eduardavalerio/los/codes/data_tonetcdf-produtos/AMSTAS_*.nc')
 ds.sort()
 print(ds)
